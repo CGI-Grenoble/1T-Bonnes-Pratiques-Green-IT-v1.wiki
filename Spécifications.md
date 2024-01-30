@@ -2,10 +2,11 @@
 
 ## Priorité 1
 * Authentification et création d'un compte joueur (saisie pseudo, ...)
-* Page accueil du joueur (modifier pseudo, voir liste des équipes, voir liste de pratiques, liens vers les ressources utiles)
-* Créer une équipe
-* Demander à rejoindre une équipe
-* Créer une partie et inviter des joueurs non inscrits via saisie email (envoi d'invitation)
+* Page accueil du joueur (modifier pseudo, voir liste des organisations auxquelles j'appartiens, voir liste de pratiques, liens vers les ressources utiles)
+* Créer une organisation (et j'en deviens owner)
+* Demander à rejoindre une organisation
+* Inviter des joueurs non inscrits via saisie email (envoi d'invitation) et ajout automatique à mon organisation
+* Créer une partie 
 * Jouer une partie (tour par tour)
 * Implémenter logique de jeu : dépose d'une carte de bonne pratique
 * Implémenter logique de jeu : dépose d'une carte de mauvaise pratique et formation
@@ -21,6 +22,7 @@
 * Plateau de jeu attractif et animations de jeu
 * Explication des règles - version animée ou vidéo
 * Inviter une liste de personnes via csv avec emails
+* Déléguer les droits sur une organisation
 
 
 # Besoins non fonctionnels
