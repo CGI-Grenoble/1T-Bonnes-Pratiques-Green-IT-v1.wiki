@@ -11,6 +11,7 @@
 * Implémenter logique de jeu : dépose d'une carte de mauvaise pratique et formation
 * Implémenter logique de jeu : différenciation des 3 types de mauvaises pratiques et formation
 * Implémenter logique de jeu : dépose d'une carte de sensibilisation
+* Après chaque bonne ou mauvaise pratique - sélectionner que faire de la pratique (non applicable, déjà appliquée, à appliquer en priorité)
 * Liens vers la description de la pratique dans les référentiels (115 BP ou GR491)
 * Explication des règles - version simple
 * Implémentation logique de jeu : dépose d'une carte experts
