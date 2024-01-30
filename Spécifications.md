@@ -36,3 +36,7 @@
 * Sécurité: l'accès au jeu doit se faire via un SSO (s'appuyer par exemple sur Keycloak qui permet de s'authentifier sur plusieurs fournisseurs SSO)
 * Sécurité: un audit de code (effectué par CGI) sera réalisé sur le code produit
 * Technologies de développement: Front-end : Java+Spring ou Node, Back-end: Single Page Application Javascript ou Typescript (Angular, VueJS ou Svelte)
+
+# Ressources
+
+Icones, images, cartes, étui sont disponibles sur https://drive.google.com/drive/folders/1e13BtfaHi_Ph1Zt1289Rq24uwhxf1ors?usp=drive_link
