@@ -23,6 +23,7 @@
 * Explication des règles - version animée ou vidéo
 * Inviter une liste de personnes via csv avec emails
 * Déléguer les droits sur une organisation
+* Chat pour discussion entre les joueurs
 
 
 # Besoins non fonctionnels
