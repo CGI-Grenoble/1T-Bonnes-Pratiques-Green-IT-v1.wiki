@@ -25,7 +25,7 @@
 # Besoins non fonctionnels
 
 * Multilingue : avec implémentation de 2 langues pour démarrer (français et anglais)
-* Accessible via un navigateur web
+* Accessible via un navigateur web et sur mobile => privilégier une PWA (Progressive Web App) - Jeu connecté uniquement - pas de besoin déconnecté
 * Accessibilité : tester l'accessibilité du site développé et le rendre accessible pour les daltoniens à minima
 * Green IT : tester l'utilisation de ressources du site avec GreenIT analyser et Lighthouse et adopter les bonnes pratiques de base (notamment au niveau de la compression des images)
 * Performance: toute action réalisée sur le site doit avoir une latence de moins d'1 seconde
