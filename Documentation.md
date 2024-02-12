@@ -1,16 +1,16 @@
 ## Utilisateurs
 
-- Le site est géré par un ou plusieurs administrateurs qui possèdent tous les droits (accès à la base de donnée, modifier les rôles...). Ils peuvent sélectionner certains utilisateurs et leur assigner le rôle de modérateur.
-- Un modérateur peut créer et gérer des organisations. Un modérateur peut inviter et supprimer des utilisateurs d'une organisation.
+- Le site est géré par un ou plusieurs administrateurs qui possèdent tous les droits (accès à la base de donnée, modifier les rôles...). Ils peuvent sélectionner certains utilisateurs et leur assigner le rôle de org-admin.
+- Un org-admin peut gérer des organisations. Un org-admin peut inviter et supprimer des utilisateurs d'une organisation.
 - Un utilisateur est le rôle de base de l'application. Il peut rejoindre des organisations publiques et créer et rejoindre des salons de jeu.
 
 ## Organisations
 
 Il existe deux types d'organisations:
-- Des organisations publics qui seront visibles par tout utilisateur connecté. N'importe qui peut demander à rejoindre ces organisations. Lorsqu'une demande pour rejoindre une organisation a été effectuée, le(s) modérateur(s) de l'organisation peut accepter ou non la demande.
-- Des organisations privées qui ne sont pas visibles et seulement joignables via une invitation envoyée par le(s) modérateur(s) de l'organisation. Les personnes sont invitées via un lien qui les font automatiquement rejoindre l'organisation sans validation supplémentaire. Le lien n'est utilisable qu'une seule fois et possède une durée déterminée par le modérateur. (Une invitation est aussi possible pour les organisations publics)
+- Des organisations publiques qui seront visibles par tout utilisateur connecté. N'importe qui peut demander à rejoindre ces organisations. Lorsqu'une demande pour rejoindre une organisation a été effectuée, le(s) org-admin de l'organisation peut accepter ou non la demande.
+- Des organisations privées qui ne sont pas visibles et seulement joignables via une invitation envoyée par le(s) org-admin de l'organisation. Les personnes sont invitées via un lien qui les font automatiquement rejoindre l'organisation sans validation supplémentaire. Le lien n'est utilisable qu'une seule fois et possède une durée déterminée par le(s) org-admin. (Une invitation est aussi possible pour les organisations publics)
 
-Les modérateurs des organisations peuvent aussi charger un document `.csv` contenant une liste d'emails. L'application enverra ensuite une invitation à rejoindre l'organisation à toutes les personnes dont leur mail est dans le fichier.
+Les org-admin des organisations peuvent aussi charger un document `.csv` contenant une liste d'emails. L'application enverra ensuite une invitation à rejoindre l'organisation à toutes les personnes dont leur mail est dans le fichier.
 
 ## Créer et rejoindre une partie
 
